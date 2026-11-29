@@ -1,0 +1,6 @@
+Advent in Simmering – verwendete fremde Bausteine
+
+three.js r128 – Copyright 2010-2021 Three.js Authors – MIT-Lizenz (https://github.com/mrdoob/three.js/blob/r128/LICENSE)
+Schrift „Press Start 2P“ – Copyright 2012 The Press Start 2P Project Authors (CodeMan38) – SIL Open Font License 1.1
+Schrift „VT323“ – Copyright 2011 The VT323 Project Authors (Peter Hull) – SIL Open Font License 1.1
+Die Musik besteht aus alten, freien Weihnachtsliedern, live im Browser erzeugt.
