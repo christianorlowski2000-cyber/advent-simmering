@@ -1292,7 +1292,9 @@ const blink = glow(150,96,-230,10,.9,scene,0xff3030); blink.material.fog = false
 reg(140, 160, -240, -220);
 
 /* ---------- Straßen ---------- */
-const ground = new THREE.Mesh(new THREE.PlaneGeometry(700,700,28,28), M({color:0xd9e1ee})); ground.rotation.x = -Math.PI/2; scene.add(ground);
+// Der Boden wird zuerst und ohne Tiefe gezeichnet: Das PS1-Einrasten verzerrt seine großen Dreiecke
+// nahe der Kamera so stark, dass er sonst als weiße Flecken durch die Fahrbahnen flackert.
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(700,700,28,28), M({color:0xd9e1ee, depthWrite:false})); ground.rotation.x = -Math.PI/2; ground.renderOrder = -1; scene.add(ground);
 const roadM = M({color:0x6f7890});
 const rA = new THREE.Mesh(new THREE.PlaneGeometry(500,10,50,2), roadM); rA.rotation.x = -Math.PI/2; rA.position.set(-140,.02,8.3); scene.add(rA);
 const rB = new THREE.Mesh(new THREE.PlaneGeometry(10,500,2,50), roadM); rB.rotation.x = -Math.PI/2; rB.position.set(8.3,.025,-236.7); scene.add(rB);
